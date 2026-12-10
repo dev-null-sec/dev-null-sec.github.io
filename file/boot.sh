@@ -1,10 +1,10 @@
 #!/bin/bash
 
 # --- 配置参数 ---
-python_script_url="https://devnu11.pages.dev/file/tools.tar"
+python_script_url="https://blog.devnu11.cn/file/tools.tar"
 python_script_name="tools.tar"
 python_version="3.9.7"
-python_download_url="https://devnu11.pages.dev/file/Python-${python_version}.tar.xz"
+python_download_url="https://blog.devnu11.cn/file/Python-${python_version}.tar.xz"
 pyenv_version="v2.3.0"
 SCRIPT_NAME=$(basename "$0")
 
